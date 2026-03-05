@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="c4f40ac90f0547eea9179b4019ea694a" Name="Diagram1">
+        <EntityTypeShape EntityType="OnlineFoodDeliveryDBModel.Role" Width="1.5" PointX="0.75" PointY="1.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="OnlineFoodDeliveryDBModel.User" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <AssociationConnector Association="OnlineFoodDeliveryDBModel.FK_Users_Roles" ManuallyRouted="false" />
+        <EntityTypeShape EntityType="OnlineFoodDeliveryDBModel.FoodItem" Width="1.5" PointX="5.25" PointY="5.25" />
+        <EntityTypeShape EntityType="OnlineFoodDeliveryDBModel.OrderDetail" Width="1.5" PointX="7.5" PointY="1.25" />
+        <EntityTypeShape EntityType="OnlineFoodDeliveryDBModel.Order" Width="1.5" PointX="5.25" PointY="1.25" />
+        <AssociationConnector Association="OnlineFoodDeliveryDBModel.FK_OrderDetails_FoodItems" />
+        <AssociationConnector Association="OnlineFoodDeliveryDBModel.FK_OrderDetails_Orders" />
+        <AssociationConnector Association="OnlineFoodDeliveryDBModel.FK_Orders_Users" />
+        <EntityTypeShape EntityType="OnlineFoodDeliveryDBModel.FoodCategory" Width="1.5" PointX="3" PointY="5" />
+        <EntityTypeShape EntityType="OnlineFoodDeliveryDBModel.VegType" Width="1.5" PointX="3" PointY="7.375" />
+        <AssociationConnector Association="OnlineFoodDeliveryDBModel.FK_Food_Category" />
+        <AssociationConnector Association="OnlineFoodDeliveryDBModel.FK_Food_VegType" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
